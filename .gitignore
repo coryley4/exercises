@@ -1,0 +1,8 @@
+# coryley4/exercises
+.DS_Store
+*.local
+.cache/
+*.bak
+.idea/
+.env.*.local
+Thumbs.db

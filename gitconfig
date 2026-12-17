@@ -1,0 +1,5 @@
+# exercises (coryley4): Tested locally on macOS and Linux.
+[init]
+	defaultBranch = main
+[pull]
+	rebase = true
